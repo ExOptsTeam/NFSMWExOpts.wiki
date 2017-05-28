@@ -12,7 +12,7 @@ You can download the latest build of NFS Most Wanted Extra Options from [Release
 
 > Extra Options mods are open source. You can always review or download the source code from [here](https://www.github.com/nlgzrgn/NFSMWExOpts).
 
-You can also download it from [MEGA](https://mega.nz/#!VYAy0ADJ!-XsU0Ld9tOApb9B7GeLCxhfGrljewj7LHWNSBLG0rYs).
+You can also download it from [MEGA](https://mega.nz/#F!xUxETJoC!1XBgdvAUEJ7LPJSij-Av3A).
 
 ***
 
