@@ -55,7 +55,7 @@ You can now install **Extra Options** by following these steps below:
 
 3) Enter **NFSMWExtraOptions** folder and double tap (click) the **NFSMWExtraOptions.sln** file to open it via Visual Studio.
 ![sln file to open with VS](https://puu.sh/w3pju/ff318cf5c4.png)  
-> _Note:_ This solution is for Visual Studio 2015. To use it on other versions, check [https://msdn.microsoft.com/en-us/library/ff770576.aspx](Platform Toolset) setting out or try _something else._  
+> _Note:_ This solution is for Visual Studio 2015. To use it on other versions, check [Platform Toolset](https://msdn.microsoft.com/en-us/library/ff770576.aspx) setting out or try _something else._  
 
 4) If you want to see the source code, double tap (click) the **NFSMWExtraOptions** (or tap (click) the triangle next to it) from Solution Explorer at right side to open the file list. Locate **dllmain.cpp** here and double tap (click) to see its contents.
 ![Source Code is opened in Visual Studio](https://puu.sh/w3qbV/7abe63df57.png)  
