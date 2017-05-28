@@ -60,7 +60,7 @@ You can now install **Extra Options** by following these steps below:
 4) If you want to see the source code, double tap (click) the **NFSMWExtraOptions** (or tap (click) the triangle next to it) from Solution Explorer at right side to open the file list. Locate **dllmain.cpp** here and double tap (click) to see its contents.
 ![Source Code is opened in Visual Studio](https://puu.sh/w3qbV/7abe63df57.png)  
 
-5) Build the code by holding (right clicking) the **NFSMWExtraOptions** from Solution Explorer and selecting **Build**.
+5) Build the code by holding (right clicking) the **NFSMWExtraOptions** from Solution Explorer and selecting **Build**.  
 ![Build Solution](https://puu.sh/w3puL/d6ff7c4b69.png)  
 
 > _Note:_ Make sure you're building in Release - Win32 mode. If not, you can change it from the toolbar under the menu bar.  
