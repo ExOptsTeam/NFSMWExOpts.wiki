@@ -11,7 +11,7 @@ _!:_ We make Extra Options for NFS games in Black Box/EAGL era. Currently, we ha
 _!:_ The creator and main developer of Extra Options is **nlgzrgn**. As Extra Options series got bigger, he decided to make it a team work. So, the **ExOpts Team** was born!
 
 + ?: _Who is in the ExOpts Team?_  
-_!:_ So far, we are 11 people. nlgzrgn, 379Felipe, BloodyThunderX, Speedyheart, Dennis Stanistan, osdever, Xan1242, ArturoPlayerOne, linuxfanatic, golfstationwagon and nfsu360.
+_!:_ We have many different people in many different roles. It will be a long list if we try to paste it here.
 
 + ?: _How can I join ExOpts Team?_  
 _!:_ You need to be skilled in NFS Modding and prove yourself with sharing good stuff you made. If you're good in converting cars, you can prove yourself by converting high quality cars. If you're good in VLT stuff, do it by making nice VLT stuff that will improve gameplay experience. Making trainers, script mods, recording nice and fun videos etc. TL;DR: Go for the one which you think you're the best.
